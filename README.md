@@ -1,5 +1,9 @@
 # Token Radar // Pre-Token Launch Valuation & Farm Terminal
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/Tyo-106/token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/Tyo-106/token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 An offline, deterministic token launch radar built for make.fun's **Build the best token launch radar** (`token-radar-01`) bounty.
 
 The program reads the sealed DefiLlama protocol snapshot (`snapshot.json`), separates protocols that already trade from those recording no token, filters out wrapped/staked/bridged/CEX/versioned/live-sibling artifacts, calibrates empirical category multiples directly from the snapshot's live-token protocols, ranks **191 pre-token protocols** (covering **40/40** of the sealed watchlist plus **151** extended and early-stage discoveries), generates concrete 5-step risk-labeled farm playbooks, and ships a static dark research-terminal dashboard that renders with zero network access.
