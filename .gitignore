@@ -1,0 +1,6 @@
+out/
+out-run1/
+out-run2/
+.tmp/
+*.log
+.DS_Store
